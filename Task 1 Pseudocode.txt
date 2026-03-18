@@ -1,0 +1,9 @@
+Create a program that tells us if a customers qualify for the 20% senior citizen discount at a health food store, 
+using the year they were born. Senior citizen in this particular case is 60 years and above. 
+
+Ask for the year of birth from the customer
+
+current year - year of birth =60 year
+
+if the age is 60 and above, display a message that                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         says "Congratulations, 20% off all items instore"
+If they do not qualify, display the following, "unfortunately you do not qualify for the discount"
